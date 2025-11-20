@@ -471,7 +471,7 @@ function calculateTotalRevenue() {
 // CHALLENGE 5: Find a user by their email address
 // RESTRICTION use Only for, while, and standard logic.
 function findUserByEmail(email) {
-   for(i=0;i<spaceData.users.length;i++,i++){
+   for(i=0;i<spaceData.users.length;i++){
     if(spaceData.users[i].email==email){
         return spaceData.users[i]
     }
